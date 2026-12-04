@@ -1,7 +1,7 @@
 class PID:
     def __init__(self, kp, ki, kd):
         self.kp, self.ki, self.kd = kp, ki, kd
-        self.integral = 0.0
+        self.integral = 0.0  # accumulated error
         self.prev_error = 0.0
 
     def update(self, setpoint, measurement, dt):
