@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+build/
+*.o
+*.elf
+*.bin
+.vscode/
+.idea/
+.DS_Store
